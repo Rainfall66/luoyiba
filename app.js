@@ -267,12 +267,13 @@
   var CHARACTERS = (typeof window !== 'undefined' && (window.LUOYIBA_CHARACTERS || window.KAYIBA_CHARACTERS)) || [];
 
   /** 可猜池:数据库里 可用 === false 的角色只做存档,不参与对局。
-   *  当前被排除:莉莉蔻(2.0)、SP黎瑟(1.7) —— 这两个角色尚未完整加入《二重螺旋》正式游戏。
+   *  当前被排除:卡嘉(1.8)、莉莉蔻(2.0) —— 这两个角色尚未完整加入《二重螺旋》正式游戏。
+   *  (1.7 的「黎瑟·浴火」已于 2026-10-20 实装,已进入可猜池;与 1.0 的「黎瑟」是两条独立记录。)
    *  用「可用」字段驱动而非硬编码名字,以后上游补齐数据只要改 build_chars_db.js 的名单即可。 */
   var PLAYABLE = CHARACTERS.filter(function (c) { return c['可用'] !== false; });
   if (!PLAYABLE.length) PLAYABLE = CHARACTERS; // 兜底:字段缺失时不影响可玩性
 
-  LUOYIBA.characters = CHARACTERS; // 完整数据库(33 条)
+  LUOYIBA.characters = CHARACTERS; // 完整数据库(34 条)
   LUOYIBA.playable = PLAYABLE; // 游戏内实际可猜的角色
 
   if (typeof module !== 'undefined' && module.exports) {

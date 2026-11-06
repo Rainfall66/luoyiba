@@ -7,7 +7,7 @@
 //   近战精通/远程精通 武器精通按类别分成两行(近战:单手剑 长柄 重剑 双刀 鞭刃 太刀;远程:手枪 双枪 榴炮 霰弹枪 突击枪 弓)
 //   精通 原始武器精通数组 / 额外精通 需解锁的武器 / 标签 上游定位标签(仅存档,不上棋盘)
 //   alias 搜索别名(称号) / icon 上游资源名
-//   可用 true=已加入游戏、可作答案;false=仅存档,不参与对局(莉莉蔻/SP黎瑟)
+//   可用 true=已加入游戏、可作答案;false=仅存档,不参与对局(莉莉蔻/卡嘉)
 //   pinyin 全拼(角色名+称号,已去声调) / pinyinAbbr 首字母缩写 —— 仅用于候选联想,不能直接提交
 //   avatar 小头像路径 / images 立绘图路径数组(游戏内随机取一张);无图时为空
 //   兼容字段(不参与判定): team=出生地, role=标签第一项, crystal=属性, gender=性别, weapon=近战精通, age=0(本作无年龄数据)
@@ -547,6 +547,34 @@ window.LUOYIBA_CHARACTERS = [
   age: 0
  },
  {
+  id: 3203,
+  nickname: "卡嘉",
+  可用: false,
+  属性: "火",
+  出生地: "神弃者同盟",
+  势力: "",
+  版本: "1.8",
+  weapon: "重剑",
+  精通: ["重剑","双枪"],
+  额外精通: [],
+  标签: [],
+  birthday: "",
+  alias: "",
+  icon: "Kajia",
+  pinyin: "kajia",
+  pinyinAbbr: "kj",
+  性别: "女",
+  近战精通: ["重剑"],
+  远程精通: ["双枪"],
+  avatar: "",
+  images: [],
+  team: "神弃者同盟",
+  role: "",
+  crystal: "火",
+  gender: "女",
+  age: 0
+ },
+ {
   id: 3201,
   nickname: "海尔法",
   可用: true,
@@ -688,24 +716,24 @@ window.LUOYIBA_CHARACTERS = [
  },
  {
   id: 4103,
-  nickname: "SP黎瑟",
-  可用: false,
+  nickname: "黎瑟·浴火",
+  可用: true,
   属性: "雷",
   出生地: "海伯利亚帝国",
-  势力: "",
+  势力: "无",
   版本: "1.7",
-  weapon: "太刀",
-  精通: ["太刀","突击枪"],
-  额外精通: [],
+  weapon: "单手剑",
+  精通: ["单手剑","榴炮"],
+  额外精通: ["长柄","重剑","双刀","鞭刃"],
   标签: ["输出","技能伤害"],
-  birthday: "",
-  alias: "",
+  birthday: "0819",
+  alias: "向晨光跋涉",
   icon: "SpLise",
-  pinyin: "splise",
-  pinyinAbbr: "ls",
+  pinyin: "lisheyuhuoxiangchenguangbashe",
+  pinyinAbbr: "lsyhxcgbs",
   性别: "女",
-  近战精通: ["太刀"],
-  远程精通: ["突击枪"],
+  近战精通: ["单手剑"],
+  远程精通: ["榴炮"],
   avatar: "images/head-sp-lise.webp",
   images: ["images/head-sp-lise.webp"],
   team: "海伯利亚帝国",
