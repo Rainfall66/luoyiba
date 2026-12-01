@@ -7,7 +7,7 @@
 //   近战精通/远程精通 武器精通按类别分成两行(近战:单手剑 长柄 重剑 双刀 鞭刃 太刀;远程:手枪 双枪 榴炮 霰弹枪 突击枪 弓)
 //   精通 原始武器精通数组 / 额外精通 需解锁的武器 / 标签 上游定位标签(仅存档,不上棋盘)
 //   alias 搜索别名(称号) / icon 上游资源名
-//   可用 true=已加入游戏、可作答案;false=仅存档,不参与对局(莉莉蔻/卡嘉)
+//   可用 true=已加入游戏、可作答案;false=仅存档,不参与对局(莉莉蔻)
 //   pinyin 全拼(角色名+称号,已去声调) / pinyinAbbr 首字母缩写 —— 仅用于候选联想,不能直接提交
 //   avatar 小头像路径 / images 立绘图路径数组(游戏内随机取一张);无图时为空
 //   兼容字段(不参与判定): team=出生地, role=标签第一项, crystal=属性, gender=性别, weapon=近战精通, age=0(本作无年龄数据)
@@ -549,27 +549,27 @@ window.LUOYIBA_CHARACTERS = [
  {
   id: 3203,
   nickname: "卡嘉",
-  可用: false,
+  可用: true,
   属性: "火",
-  出生地: "神弃者同盟",
-  势力: "",
+  出生地: "海伯利亚帝国",
+  势力: "神弃者同盟",
   版本: "1.8",
-  weapon: "重剑",
-  精通: ["重剑","双枪"],
-  额外精通: [],
-  标签: [],
-  birthday: "",
-  alias: "",
+  weapon: "鞭刃",
+  精通: ["鞭刃","手枪"],
+  额外精通: ["单手剑","长柄","双刀","太刀"],
+  标签: ["输出","技能伤害","辅助"],
+  birthday: "1208",
+  alias: "群氓的牲王",
   icon: "Kajia",
-  pinyin: "kajia",
-  pinyinAbbr: "kj",
+  pinyin: "kajiaqunmangdeshengwang",
+  pinyinAbbr: "kjqmdsw",
   性别: "女",
-  近战精通: ["重剑"],
-  远程精通: ["双枪"],
-  avatar: "",
-  images: [],
-  team: "神弃者同盟",
-  role: "",
+  近战精通: ["鞭刃"],
+  远程精通: ["手枪"],
+  avatar: "images/head-kajia.webp",
+  images: ["images/head-kajia.webp"],
+  team: "海伯利亚帝国",
+  role: "输出",
   crystal: "火",
   gender: "女",
   age: 0
